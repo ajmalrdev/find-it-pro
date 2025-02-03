@@ -1,0 +1,119 @@
+<body>
+  <header>
+    <nav>
+      <div class="logo">TechSolutions</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="rating.html">Rate Companies</a></li>
+        <li><a href="listing.html">Company Listings</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="details-section">
+    <div class="details-container">
+      <h2>Company A</h2>
+      <p class="tagline">Innovative IT Solutions for Your Business</p>
+
+      <!-- Company Details -->
+      <div class="company-details">
+        <!-- Company Overview -->
+        <div class="company-overview">
+          <img src="https://via.placeholder.com/200" alt="Company A Logo" class="company-logo">
+          <div class="overview-text">
+            <h3>About Us</h3>
+            <p>Company A is a leading provider of IT solutions, specializing in cloud computing, cybersecurity, and software development. With over 10 years of experience, we help businesses streamline their operations and achieve their goals through cutting-edge technology.</p>
+          </div>
+        </div>
+
+        <!-- Services -->
+        <div class="company-services">
+          <h3>Our Services</h3>
+          <ul>
+            <li><i class="fas fa-cloud"></i> Cloud Computing</li>
+            <li><i class="fas fa-shield-alt"></i> Cybersecurity</li>
+            <li><i class="fas fa-code"></i> Software Development</li>
+            <li><i class="fas fa-chart-line"></i> Data Analytics</li>
+            <li><i class="fas fa-headset"></i> IT Consulting</li>
+          </ul>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="company-contact">
+          <h3>Contact Us</h3>
+          <p><i class="fas fa-envelope"></i> <strong>Email:</strong> incom</p>
+          <p><i class="fas fa-phone"></i> <strong>Phone:</strong> +1 (123) 456-7890</p>
+          <p><i class="fas fa-map-marker-alt"></i> <strong>Address:</strong> 123 Tech Street, Silicon Valley, CA, USA</p>
+        </div>
+
+        <!-- Rating and Comment Section -->
+        <div class="rating-comment-section">
+          <h3>Rate and Review</h3>
+          <div class="rating-input">
+            <span>Your Rating:</span>
+            <div class="stars">
+              <i class="fas fa-star" data-value="1"></i>
+              <i class="fas fa-star" data-value="2"></i>
+              <i class="fas fa-star" data-value="3"></i>
+              <i class="fas fa-star" data-value="4"></i>
+              <i class="fas fa-star" data-value="5"></i>
+            </div>
+            <span class="rating-text">0/5</span>
+          </div>
+          <form class="comment-form">
+            <textarea placeholder="Write your review here..." required></textarea>
+            <button type="submit">Submit Review</button>
+          </form>
+        </div>
+
+        <!-- Display Reviews -->
+        <div class="reviews-section">
+          <h3>Client Reviews</h3>
+          <div class="review">
+            <div class="review-header">
+              <span class="reviewer">John Doe</span>
+              <span class="review-rating">★★★★☆ <strong>4/5</strong></span>
+            </div>
+            <p class="review-text">Great company! Their cloud solutions helped us scale our business efficiently.</p>
+          </div>
+          <div class="review">
+            <div class="review-header">
+              <span class="reviewer">Jane Smith</span>
+              <span class="review-rating">★★★★★ <strong>5/5</strong></span>
+            </div>
+            <p class="review-text">Excellent service and support. Highly recommend their cybersecurity services.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Back to Listings Button -->
+      <a href="listing.html" class="back-button">Back to Listings</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2023 TechSolutions. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // JavaScript for Star Rating
+    const stars = document.querySelectorAll('.stars i');
+    const ratingText = document.querySelector('.rating-text');
+
+    stars.forEach((star) => {
+      star.addEventListener('click', function () {
+        const value = parseInt(this.getAttribute('data-value'));
+        ratingText.textContent = `${value}/5`;
+
+        stars.forEach((s, index) => {
+          if (index < value) {
+            s.classList.add('active');
+          } else {
+            s.classList.remove('active');
+          }
+        });
+      });
+    });
+  </script>
+</body>

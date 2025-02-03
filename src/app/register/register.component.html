@@ -1,0 +1,78 @@
+<body>
+  <header>
+    <nav>
+      <div class="logo">FindITPro</div>
+      <ul class="nav-links">
+        <li><a [routerLink]="['/home']">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="register-section">
+    <div class="register-container">
+      <h2>Register Your Company</h2>
+      <p>Join our network of IT companies and showcase your services.</p>
+
+      <!-- Registration Form -->
+      <form class="register-form" action="#" method="POST" enctype="multipart/form-data">
+        <!-- Company Details -->
+        <div class="form-group">
+          <label for="company-name"><i class="bi bi-building-fill"></i> Company Name</label>
+          <input type="text" id="company-name" name="company-name" placeholder="Enter your company name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="company-email"><i class="bi bi-envelope-fill"></i> Company Email</label>
+          <input type="email" id="company-email" name="company-email" placeholder="Enter your company email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="company-phone"><i class="bi bi-telephone-fill"></i> Company Phone</label>
+          <input type="tel" id="company-phone" name="company-phone" placeholder="Enter your company phone number" required>
+        </div>
+
+        <div class="form-group">
+          <label for="company-address"><i class="bi bi-house-door-fill"></i> Company Address</label>
+          <input type="text" id="company-address" name="company-address" placeholder="Enter your company address" required>
+        </div>
+
+        <!-- Category -->
+        <div class="form-group">
+          <label for="company-category"><i class="bi bi-list"></i> Category</label>
+          <select id="company-category" name="company-category" required>
+            <option value="" disabled selected>Select a category</option>
+            <option value="cloud-computing">Cloud Computing</option>
+            <option value="cybersecurity">Cybersecurity</option>
+            <option value="software-development">Software Development</option>
+            <option value="data-analytics">Data Analytics</option>
+            <option value="it-consulting">IT Consulting</option>
+          </select>
+        </div>
+
+        <!-- Location -->
+        <div class="form-group">
+          <label for="company-location"><i class="bi bi-geo-alt-fill"></i> Location</label>
+          <input type="text" id="company-location" name="company-location" placeholder="Enter your company location" required>
+        </div>
+
+        <!-- Photo Upload -->
+        <div class="form-group file-upload">
+          <label for="company-photo"><i class="bi bi-camera-fill"></i> Upload Company Logo</label>
+          <input type="file" id="company-photo" name="company-photo" accept="image/*" required>
+          <div class="upload-area">
+            <i class="bi bi-cloud-arrow-up"></i>
+            <p>Drag & drop or click to upload</p>
+          </div>
+        </div>
+        <!-- Submit Button -->
+        <button type="submit" class="submit-button">Register Now</button>
+      </form>
+    </div>
+  </section>
+  <footer>
+    <p>&copy; 2025 Find IT Pro. All rights reserved.</p>
+  </footer>
+</body>

@@ -1,0 +1,84 @@
+<body>
+  <header>
+    <nav>
+      <div class="logo">FindITPro</div>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a [routerLink]="['/login']">LOGIN</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <h1>Bridging Innovation and Expertise</h1>
+      <p>Your Trusted IT Network Connecting Clients to Top-Tier Technology Solutions.</p>
+      <a [routerLink]="['/home']" class="cta-button">Explore</a>
+    </div>
+  </header>
+
+  <section id="services" class="services-section">
+    <h2>Our Services</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>Cloud Computing</h3>
+        <p>Scalable and secure cloud solutions tailored to your needs.</p>
+      </div>
+      <div class="service-card">
+        <h3>Cybersecurity</h3>
+        <p>Protect your business from cyber threats with our advanced solutions.</p>
+      </div>
+      <div class="service-card">
+        <h3>Software Development</h3>
+        <p>Custom software solutions to streamline your operations.</p>
+      </div>
+      <div class="service-card">
+        <h3>IT Consulting & Strategy</h3>
+        <p>Helping clients identify their IT needs and goals.
+          Recommending the best IT solutions and service providers.</p>
+      </div>
+      <div class="service-card">
+        <h3>Vendor Matching & Management</h3>
+        <p>Connecting clients with trusted IT companies for their specific requirements</p>
+      </div>
+      <div class="service-card">
+        <h3>Project Outsourcing</h3>
+        <p>Matching clients with specialized IT teams for software development, cloud solutions, etc</p>
+      </div>
+      <div class="service-card">
+        <h3>Talent Acquisition & Staffing</h3>
+        <p>Providing skilled IT professionals for short-term or long-term projects</p>
+      </div>
+      <div class="service-card">
+        <h3>IT Support & Maintenance</h3>
+        <p>Ensuring smooth operation and maintenance of IT systems</p>
+      </div>
+      <div class="service-card">
+        <h3>Cost Optimization</h3>
+        <p>Negotiating contracts with IT service providers for better rates.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about-section">
+    <h2>About Us</h2>
+    <p>Welcome to Find IT Pro, the trusted bridge between businesses and top-tier IT solutions. We specialize in connecting clients with the best IT companies and professionals, ensuring seamless collaboration and exceptional results.
+
+      Our mission is to simplify the complex world of technology by acting as your strategic partner. Whether you need expert IT consulting, project outsourcing, or skilled talent, we match you with the right resources to meet your goals efficiently and cost-effectively.
+      
+      With a vast network of trusted IT providers and a commitment to quality, we empower businesses to innovate, grow, and thrive in today’s digital landscape. Let us handle the connections while you focus on what matters most—your success.</p>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Find IT Pro. All rights reserved.</p>
+  </footer>
+</body>
