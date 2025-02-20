@@ -32,7 +32,7 @@ body {
   
   /* Header and Navigation */
   header {
-    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    background: linear-gradient(135deg, #384367, #45537f);
     color: #fff;
     padding: 20px 0;
   }
@@ -95,9 +95,12 @@ body {
   }
   
   .category-filter h3 {
-    font-size: 20px;
+    font-size: 19px;
     margin-bottom: 15px;
-    color: #6a11cb;
+    color: #45537f;
+    font-family: 'Poppins';
+    font-weight: 600;
+    text-transform: uppercase;
   }
   
   .category-filter ul {
@@ -118,7 +121,7 @@ body {
   
   .category-filter ul li a:hover,
   .category-filter ul li a.active {
-    color: #6a11cb;
+    color: #384367;
     font-weight: 600;
   }
   
@@ -186,17 +189,18 @@ body {
   
   .view-details {
     display: inline-block;
-    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    background: #45537f;
     color: #fff;
     padding: 10px 20px;
-    border-radius: 25px;
+    border-radius: 15px;
     font-size: 14px;
     text-decoration: none;
     transition: opacity 0.3s ease;
+    font-family: 'Poppins';
   }
   
   .view-details:hover {
-    opacity: 0.9;
+    background-color: #384367;
   }
   
   /* Footer */

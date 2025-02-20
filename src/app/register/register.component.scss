@@ -14,7 +14,7 @@ body {
 h2 {
   font-size: 36px;
   margin-bottom: 10px;
-  color: #6a11cb;
+  color: #45537f;
 }
 
 p {
@@ -27,7 +27,7 @@ label i{
 }
 /* Header and Navigation */
 header {
-  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  background: linear-gradient(135deg, #384367, #45537f);
   color: #fff;
   padding: 20px 0;
 }
@@ -96,7 +96,7 @@ nav {
 
 .form-group label i {
   margin-right: 10px;
-  color: #6a11cb;
+  color: #45537f;
 }
 
 .form-group input,
@@ -148,7 +148,7 @@ nav {
 
 .upload-area i {
   font-size: 32px;
-  color: #6a11cb;
+  color: #45537f;
   margin-bottom: 10px;
 }
 
@@ -160,11 +160,11 @@ nav {
 
 /* Submit Button */
 .submit-button {
-  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  background: #45537f;
   color: #fff;
   padding: 12px 30px;
   border: none;
-  border-radius: 15px;
+  border-radius: 5px;
   font-size: 16px;
   cursor: pointer;
   transition: opacity 0.3s ease;
@@ -172,7 +172,7 @@ nav {
 }
 
 .submit-button:hover {
-  opacity: 0.9;
+  background-color: #384367;
 }
 
 /* Footer */

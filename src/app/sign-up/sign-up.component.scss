@@ -21,7 +21,7 @@ body {
   
   /* Header and Navigation */
   header {
-    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    background: linear-gradient(135deg, #384367, #45537f);
     color: #fff;
     padding: 20px 0;
   }
@@ -112,11 +112,11 @@ body {
 }
 
 .signup-button {
-  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  background: #45537f;
   color: #fff;
   padding: 12px 30px;
   border: none;
-  border-radius: 25px;
+  border-radius: 5px;
   font-size: 16px;
   cursor: pointer;
   transition: opacity 0.3s ease;
@@ -124,7 +124,7 @@ body {
 }
 
 .signup-button:hover {
-  opacity: 0.9;
+  background-color: #384367;
 }
 
 .login-link {

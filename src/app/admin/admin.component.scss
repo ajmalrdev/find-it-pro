@@ -15,7 +15,10 @@ body {
   h2 {
     font-size: 36px;
     margin-bottom: 10px;
-    color: #6a11cb;
+    color: #384367;
+    text-transform: uppercase;
+    font-family: 'Poppins';
+    font-weight: 600;
   }
   
   h3 {
@@ -32,7 +35,7 @@ body {
   
   /* Header and Navigation */
   header {
-    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    background: linear-gradient(135deg, #384367, #45537f);
     color: #fff;
     padding: 20px 0;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -93,7 +96,7 @@ body {
   .function-card h3 {
     font-size: 20px;
     margin-bottom: 15px;
-    color: #6a11cb;
+    color: #2575fc;
   }
   
   .function-card h3 i {
@@ -103,17 +106,17 @@ body {
   .function-card .count {
     font-size: 32px;
     font-weight: 600;
-    color: #2575fc;
+    color: #333;
 
   }
   
   .function-card .view-button,
   .function-card .add-button {
     display: inline-block;
-    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    background:  #45537f;
     color: #fff;
     padding: 10px 20px;
-    border-radius: 25px;
+    border-radius: 15px;
     font-size: 14px;
     text-decoration: none;
     transition: opacity 0.3s ease;
@@ -139,7 +142,7 @@ body {
   }
   
   .delete-form button {
-    background: #ff4d4d;
+    background: #45537f;
     color: #fff;
     margin-top: 10px;
     padding: 15px;
@@ -151,7 +154,7 @@ body {
   }
   
   .delete-form button:hover {
-    opacity: 0.9;
+    background-color: #384367;
   }
   
   /* Company List */
@@ -197,7 +200,7 @@ body {
   }
   
   .edit-button {
-    background: #6a11cb;
+    background: #45537f;
     color: #fff;
     margin-right: 10px;
   }
