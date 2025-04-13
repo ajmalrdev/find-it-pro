@@ -11,11 +11,10 @@ body {
     line-height: 1.6;
     background: #f4f4f9;
   }
-  
   h2 {
     font-size: 36px;
     margin-bottom: 10px;
-    color: #6a11cb;
+    color: #384367;
   }
   
   h3 {
@@ -32,17 +31,16 @@ body {
   
   /* Header and Navigation */
   header {
-    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    background: linear-gradient(135deg, #384367, #45537f);
     color: #fff;
     padding: 20px 0;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   }
   
   nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    max-width: 1200px;
+    max-width: 1500px;
     margin: 0 auto;
     padding: 0 20px;
   }
@@ -55,19 +53,26 @@ body {
   .nav-links {
     list-style: none;
     display: flex;
-    gap: 20px;
+    gap:30px;
+    align-items: center;
   }
   
   .nav-links li a {
+    font-size: 18px;
+    text-decoration: none;
     color: #fff;
-    font-weight: 400;
+    font-weight: 500;
     transition: color 0.3s ease;
   }
+  #user{
+    font-size: 25px;
+  }
+
   
   .nav-links li a:hover {
-    color: #ffdd57;
+    color: #d4cfcf;
   }
-  
+
   /* Details Section */
   .details-section {
     padding: 80px 20px;
@@ -85,7 +90,7 @@ body {
   
   .tagline {
     font-size: 20px;
-    color: #2575fc;
+    color: #45537f;
     margin-bottom: 40px;
   }
   
@@ -117,7 +122,7 @@ body {
   }
   
   .company-services ul li {
-    font-size: 16px;
+    font-size: 20px;
     color: #444;
     margin-bottom: 10px;
     display: flex;
@@ -126,8 +131,41 @@ body {
   }
   
   .company-services ul li i {
-    color: #6a11cb;
+    color: #384367;
   }
+
+
+  /* Contact and Map Container */
+.contact-map-container {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.company-contact {
+  flex: 1;
+}
+
+.map-container {
+  flex: 1;
+}
+
+.map {
+  height: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .contact-map-container {
+    flex-direction: column;
+  }
+
+  .map {
+    height: 200px;
+  }
+}
   
   .company-contact {
     margin-bottom: 40px;
@@ -142,9 +180,20 @@ body {
   }
   
   .company-contact p i {
-    color: #6a11cb;
+    color: #384367    ;
+    font-size: 20px;
   }
-  
+  .company-contact button{
+    display: inline-block;
+    background: #384367;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+    margin-top: 20px;
+  }
   /* Rating and Comment Section */
   .rating-comment-section {
     margin-bottom: 40px;
@@ -189,13 +238,13 @@ body {
   }
   
   .comment-form button {
-    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    display: inline-block;
+    background: #384367;
     color: #fff;
     padding: 12px 30px;
-    border: none;
-    border-radius: 25px;
+    border-radius: 8px;
     font-size: 16px;
-    cursor: pointer;
+    text-decoration: none;
     transition: opacity 0.3s ease;
   }
   
@@ -241,10 +290,10 @@ body {
   /* Back Button */
   .back-button {
     display: inline-block;
-    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    background: #384367;
     color: #fff;
     padding: 12px 30px;
-    border-radius: 25px;
+    border-radius: 8px;
     font-size: 16px;
     text-decoration: none;
     transition: opacity 0.3s ease;

@@ -2,7 +2,14 @@
   <header>
     <nav>
       <div class="logo">FindITPro</div>
-      <ul class="nav-links">
+      <!-- Hamburger Menu Icon -->
+      <div class="hamburger" (click)="toggleNav()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <!-- Navigation Links -->
+      <ul class="nav-links" [class.active]="isNavActive">
         <li><a href="#services">Services</a></li>
         <li><a href="#about">About Us</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -12,49 +19,37 @@
     <div class="hero">
       <h1>Bridging Innovation and Expertise</h1>
       <p>Your Trusted IT Network Connecting Clients to Top-Tier Technology Solutions.</p>
-      <a [routerLink]="['/home']" class="cta-button">Explore</a>
+      <a (click)="goToHome()" class="cta-button">Explore</a>
     </div>
   </header>
-
   <section id="services" class="services-section">
     <h2>Our Services</h2>
     <div class="services-grid">
       <div class="service-card">
-        <h3>Cloud Computing</h3>
-        <p>Scalable and secure cloud solutions tailored to your needs.</p>
+        <h3>Client Matching & Lead Generation</h3>
+        <p>AI-powered matching, verified leads, RFP system.</p>
       </div>
       <div class="service-card">
-        <h3>Cybersecurity</h3>
-        <p>Protect your business from cyber threats with our advanced solutions.</p>
+        <h3>Marketing & Branding</h3>
+        <p>Profile optimization, SEO, content marketing, social media promotion.</p>
       </div>
       <div class="service-card">
-        <h3>Software Development</h3>
-        <p>Custom software solutions to streamline your operations.</p>
+        <h3>Networking & Collaboration</h3>
+        <p>Virtual events, industry networking, partnership programs.</p>
       </div>
       <div class="service-card">
-        <h3>IT Consulting & Strategy</h3>
-        <p>Helping clients identify their IT needs and goals.
-          Recommending the best IT solutions and service providers.</p>
+        <h3>Business & Sales Support</h3>
+        <p> Consulting, CRM tools, proposal templates, sales resources.</p>
       </div>
       <div class="service-card">
-        <h3>Vendor Matching & Management</h3>
-        <p>Connecting clients with trusted IT companies for their specific requirements</p>
+        <h3>Technical & Support Services</h3>
+        <p> IT service directory, project management, freelancer hiring, client reviews.
+        </p>
       </div>
       <div class="service-card">
-        <h3>Project Outsourcing</h3>
-        <p>Matching clients with specialized IT teams for software development, cloud solutions, etc</p>
-      </div>
-      <div class="service-card">
-        <h3>Talent Acquisition & Staffing</h3>
-        <p>Providing skilled IT professionals for short-term or long-term projects</p>
-      </div>
-      <div class="service-card">
-        <h3>IT Support & Maintenance</h3>
-        <p>Ensuring smooth operation and maintenance of IT systems</p>
-      </div>
-      <div class="service-card">
-        <h3>Cost Optimization</h3>
-        <p>Negotiating contracts with IT service providers for better rates.</p>
+        <h3>Funding & Investment Support</h3>
+          <p> Connect startups with investors, grant opportunities, and crowdfunding platforms.
+          </p>
       </div>
     </div>
   </section>
@@ -71,10 +66,10 @@
   <section id="contact" class="contact-section">
     <h2>Contact Us</h2>
     <form>
-      <input type="text" placeholder="Your Name" required>
-      <input type="email" placeholder="Your Email" required>
-      <textarea placeholder="Your Message" required></textarea>
-      <button type="submit">Send Message</button>
+      <input type="text" [(ngModel)]="contactMessage.name" name="name" placeholder="Your Name" required>
+      <input type="email" [(ngModel)]="contactMessage.email" name="email" placeholder="Your Email" required>
+      <textarea [(ngModel)]="contactMessage.message" name="message" placeholder="Your Message" required></textarea>
+      <button type="button" (click)="sendMessage()">Send Message</button>
     </form>
   </section>
 

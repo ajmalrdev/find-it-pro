@@ -1,0 +1,61 @@
+<body>
+    <header>
+      <nav>
+        <div class="logo">TechSolutions</div>
+        <ul class="nav-links">
+          <li><a [routerLink]="['/home']">Home</a></li>
+        </ul>
+      </nav>
+    </header>
+  
+    <section class="chat-section">
+      <div class="chat-container">
+        <!-- Left: User List -->
+        <div class="user-list">
+            <h2>Chats</h2>
+            <ul>
+              <li (click)="selectUser(currentUser)" [class.active]="selectedUser?.id === currentUser.id">
+                <span class="user-name">💾 Saved Messages</span>
+              </li>
+              <li *ngFor="let user of users" (click)="selectUser(user)" [class.active]="selectedUser?.id === user.id">
+                <span class="user-name">{{ user.name }}</span>
+                <span class="last-message">{{ user.lastMessage }}</span>
+                <span class="user-status" [class.online]="user.status === 'Online'">{{ user.status }}</span>
+              </li>
+            </ul>
+          </div>
+          
+  
+        <!-- Right: Chat Window -->
+        <div class="chat-window" *ngIf="selectedUser">
+          <div class="chat-header">
+            <h3>{{ selectedUser.name }}</h3>
+            <span class="user-status" [class.online]="selectedUser.status === 'Online'">{{ selectedUser.status }}</span>
+          </div>
+  
+          <!-- Messages Area -->
+          <div class="chat-messages" #chatMessages>
+            <div *ngFor="let msg of messages" class="message" [ngClass]="{'sent': msg.sender === currentUser.id, 'received': msg.sender !== currentUser.id}">
+              <p><strong>{{ msg.sender === currentUser.id ? 'You' : selectedUser.name }}:</strong> {{ msg.text }}</p>
+              <span class="message-time">{{ msg.timestamp | date:'shortTime' }}</span>
+            </div>
+          </div>
+          
+          <!-- Chat Input -->
+          <div class="chat-input">
+            <input [(ngModel)]="newMessage" type="text" placeholder="Type a message..." (keyup.enter)="sendMessage()">
+            <button (click)="sendMessage()"><i class="bi bi-send"></i></button>
+          </div>
+        </div>
+  
+        <div class="chat-placeholder" *ngIf="!selectedUser">
+          <p>Select a user to start chatting</p>
+        </div>
+      </div>
+    </section>
+  
+    <footer>
+      <p>&copy; 2023 TechSolutions. All rights reserved.</p>
+    </footer>
+  </body>
+  

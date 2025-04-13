@@ -16,29 +16,27 @@
         <!-- Total Companies -->
         <div class="function-card">
           <h3><i class="bi bi-building-fill"></i> Total Companies</h3>
-          <p class="count">3</p>
-          <a href="" class="view-button">View All</a>
+          <p class="count">{{totalCompanies}}</p>
         </div>
   
         <!-- Delete Company -->
         <div class="function-card">
-          <h3><i class="bi bi-trash-fill"></i> Delete Company</h3>
-          <form class="delete-form">
-            <input type="text" placeholder="Enter Company ID" required>
-            <button type="submit">Delete</button>
-          </form>
+          <div class="function-card">
+            <h3><i class="bi bi-building-fill-add"></i>Requests</h3>
+            <a [routerLink]="['/requests']" class="view-button">View Requests</a>
+          </div>
         </div>
   
         <!-- Add Company -->
         <div class="function-card">
           <h3><i class="bi bi-plus"></i> Add Company</h3>
-          <a href="register.html" class="add-button">Add New Company</a>
+          <a [routerLink]="['/register']" class="add-button">Add New Company</a>
         </div>
   
         <!-- View Reviews -->
         <div class="function-card">
-          <h3><i class="bi bi-chat-text-fill"></i> View Reviews</h3>
-          <a href="#" class="view-button">View Reviews</a>
+          <h3><i class="bi bi-chat-text-fill"></i> View Messages</h3>
+          <a [routerLink]="['/contacts']" class="view-button">View Messages</a>
         </div>
       </div>
   
@@ -56,37 +54,24 @@
             </tr>
           </thead>
           <tbody>
-            <tr>
-              <td>1</td>
-              <td>Company A</td>
-              <td>Cloud Computing</td>
-              <td>Silicon Valley, CA</td>
+            <tr *ngFor="let company of companies; let i = index">
+              <td>{{ i + 1 }}</td>
+              <td>{{ company.name }}</td>
+              <td>{{ company.category }}</td>
+              <td>{{ company.location }}</td>
               <td>
-                <button class="edit-button"><i class="bi bi-pencil-fill"></i> Edit</button>
-                <button class="delete-button"><i class="bi bi-trash-fill"></i> Delete</button>
-                <button class="verified-button"><i class="bi bi-patch-check-fill"></i> Verify</button>
-              </td>
-            </tr>
-            <tr>
-              <td>2</td>
-              <td>Company B</td>
-              <td>Cybersecurity</td>
-              <td>New York, NY</td>
-              <td>
-                <button class="edit-button"><i class="bi bi-pencil-fill"></i> Edit</button>
-                <button class="delete-button"><i class="bi bi-trash-fill"></i> Delete</button>
-                <button class="verified-button"><i class="bi bi-patch-check-fill"></i> Verify</button>
-              </td>
-            </tr>
-            <tr>
-              <td>3</td>
-              <td>Company C</td>
-              <td>Software Development</td>
-              <td>Austin, TX</td>
-              <td>
-                <button class="edit-button"><i class="bi bi-pencil-fill"></i> Edit</button>
-                <button class="delete-button"><i class="bi bi-trash-fill"></i> Delete</button>
-                <button class="verified-button"><i class="bi bi-patch-check-fill"></i> Verify</button>
+                <button class="edit-button" (click)="editCompany(company.id)">
+                  <i class="bi bi-pencil-fill"></i> Edit
+                </button>
+                <button class="delete-button" (click)="deleteCompany(company.id)">
+                  <i class="bi bi-trash-fill"></i> Delete
+                </button>
+                <button class="verified-button" *ngIf="!company.verified" (click)="verifyCompany(company.id)">
+                  <i class="bi bi-patch-check-fill"></i> Verify
+                </button>
+                <span *ngIf="company.verified" class="verified-label">
+                  <i class="bi bi-patch-check-fill"></i> Verified
+                </span>
               </td>
             </tr>
           </tbody>
