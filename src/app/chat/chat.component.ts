@@ -43,8 +43,8 @@ export class ChatComponent implements OnInit, AfterViewChecked {
 
     let messagedUserIds = new Set<string>();
 
-    sentSnapshot.forEach((doc) => messagedUserIds.add(doc.data()['receiver']));
-    receivedSnapshot.forEach((doc) => messagedUserIds.add(doc.data()['sender']));
+    // sentSnapshot.forEach((doc) => messagedUserIds.add(doc.data()['receiver']));
+    // receivedSnapshot.forEach((doc) => messagedUserIds.add(doc.data()['sender']));
 
     if (messagedUserIds.size > 0) {
       const usersCollection = collection(this.firestore, 'users');
@@ -91,7 +91,7 @@ export class ChatComponent implements OnInit, AfterViewChecked {
   }
 
   ngOnInit(): void {
-    this.loadMessagedUsers();
+    // this.loadMessagedUsers();
   }
 
   // Auto-scroll to bottom

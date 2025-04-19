@@ -20,6 +20,8 @@ import{FIREBASE_OPTIONS } from '@angular/fire/compat';
 import { ContactsComponent } from './contacts/contacts.component';
 import { ChatComponent } from './chat/chat.component';
 import { RequestsComponent } from './requests/requests.component';
+import { ChatCompComponent } from './chat-comp/chat-comp.component';
+import { SupportComponent } from './support/support.component';
 
 @NgModule({
   declarations: [
@@ -34,6 +36,8 @@ import { RequestsComponent } from './requests/requests.component';
     ContactsComponent,
     ChatComponent,
     RequestsComponent,
+    ChatCompComponent,
+    SupportComponent,
   ],
   imports: [
     FormsModule,

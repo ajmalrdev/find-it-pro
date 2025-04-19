@@ -11,20 +11,21 @@ import { AuthGuard } from './auth.guard';
 import { ContactsComponent } from './contacts/contacts.component';
 import { ChatComponent } from './chat/chat.component';
 import { RequestsComponent } from './requests/requests.component';
+import { SupportComponent } from './support/support.component';
 
 const routes: Routes = [
   {path:'',redirectTo:'welcome',pathMatch:'full'},
   {path:'welcome',component:WelcomeComponent},
   {path:'register',component:RegisterComponent},
   {path:'home',component:HomeComponent,canActivate:[AuthGuard]},
-  {path:'view-details',component:ViewDetailsComponent},
-  {path:'admin',component:AdminComponent},
+  {path:'view-details',component:ViewDetailsComponent,canActivate:[AuthGuard]},
+  {path:'admin',component:AdminComponent,canActivate:[AuthGuard]},
   {path:'login',component:LoginComponent},
   {path:'sign-up',component:SignUpComponent},
-  {path:'contacts',component:ContactsComponent},
-  {path:'requests',component:RequestsComponent},
-  {path:'chats',component:ChatComponent}
-
+  {path:'contacts',component:ContactsComponent,canActivate:[AuthGuard]},
+  {path:'requests',component:RequestsComponent,canActivate:[AuthGuard]},
+  {path:'chat',component:ChatComponent,canActivate:[AuthGuard]},
+  {path:'help&support',component:SupportComponent,canActivate:[AuthGuard]}
 ];
 
 @NgModule({

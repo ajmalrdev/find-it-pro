@@ -55,6 +55,7 @@ export class SignUpComponent {
     if (this.user) {
       try {
         const result = await this.afAuth.createUserWithEmailAndPassword(this.user.email, this.user.password);
+        console.log(result)
         
         const userData: User = {
           uid: result.user?.uid || '',
