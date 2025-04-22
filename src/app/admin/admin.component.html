@@ -5,6 +5,7 @@
         <ul class="nav-links">
           <li><a [routerLink]="['/home']">Home</a></li>
           <li><a [routerLink]="['/admin']">Admin</a></li>
+          <li><a ><i class="bi bi-bell-fill"></i></a></li>
         </ul>
       </nav>
     </header>
@@ -20,17 +21,15 @@
         </div>
   
         <!-- Delete Company -->
-        <div class="function-card">
           <div class="function-card">
             <h3><i class="bi bi-building-fill-add"></i>Requests</h3>
             <a [routerLink]="['/requests']" class="view-button">View Requests</a>
           </div>
-        </div>
   
         <!-- Add Company -->
         <div class="function-card">
-          <h3><i class="bi bi-plus"></i> Add Company</h3>
-          <a [routerLink]="['/register']" class="add-button">Add New Company</a>
+          <h3><i class="bi bi-info-square-fill"></i> Help & Support</h3>
+          <a [routerLink]="['/helpMessages']" class="add-button">View Messages</a>
         </div>
   
         <!-- View Reviews -->
@@ -80,6 +79,6 @@
     </section>
   
     <footer>
-      <p>&copy; 2023 TechSolutions. All rights reserved.</p>
+      <p>&copy; 2025 FindITPro. All rights reserved.</p>
     </footer>
   </body>

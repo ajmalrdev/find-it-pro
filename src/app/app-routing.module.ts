@@ -12,6 +12,9 @@ import { ContactsComponent } from './contacts/contacts.component';
 import { ChatComponent } from './chat/chat.component';
 import { RequestsComponent } from './requests/requests.component';
 import { SupportComponent } from './support/support.component';
+import { ProfileComponent } from './profile/profile.component';
+import { SettingsComponent } from './settings/settings.component';
+import { HelpMessagesComponent } from './help-messages/help-messages.component';
 
 const routes: Routes = [
   {path:'',redirectTo:'welcome',pathMatch:'full'},
@@ -25,7 +28,11 @@ const routes: Routes = [
   {path:'contacts',component:ContactsComponent,canActivate:[AuthGuard]},
   {path:'requests',component:RequestsComponent,canActivate:[AuthGuard]},
   {path:'chat',component:ChatComponent,canActivate:[AuthGuard]},
-  {path:'help&support',component:SupportComponent,canActivate:[AuthGuard]}
+  {path:'help&support',component:SupportComponent,canActivate:[AuthGuard]},
+  {path:'profile',component:ProfileComponent,canActivate:[AuthGuard]},
+  {path:'settings',component:SettingsComponent,canActivate:[AuthGuard]},
+  {path:'helpMessages',component:HelpMessagesComponent,canActivate:[AuthGuard]},
+
 ];
 
 @NgModule({

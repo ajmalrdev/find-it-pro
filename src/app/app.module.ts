@@ -22,6 +22,9 @@ import { ChatComponent } from './chat/chat.component';
 import { RequestsComponent } from './requests/requests.component';
 import { ChatCompComponent } from './chat-comp/chat-comp.component';
 import { SupportComponent } from './support/support.component';
+import { ProfileComponent } from './profile/profile.component';
+import { SettingsComponent } from './settings/settings.component';
+import { HelpMessagesComponent } from './help-messages/help-messages.component';
 
 @NgModule({
   declarations: [
@@ -38,6 +41,9 @@ import { SupportComponent } from './support/support.component';
     RequestsComponent,
     ChatCompComponent,
     SupportComponent,
+    ProfileComponent,
+    SettingsComponent,
+    HelpMessagesComponent,
   ],
   imports: [
     FormsModule,

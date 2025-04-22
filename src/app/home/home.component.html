@@ -22,13 +22,13 @@
             </div>
             <ul class="menu-items">
               <li>
-                <a>
+                <a [routerLink]="['/profile']">
                   <i class="bi bi-pencil"></i>
                   Edit Profile
                 </a>
               </li>
               <li>
-                <a>
+                <a [routerLink]="['/settings']">
                   <i class="bi bi-gear"></i>
                   Settings & Privacy
                 </a>
@@ -89,7 +89,6 @@
           <li><a [ngClass]="{ 'active': selectedCategory === 'IT Research & Development' }" (click)="selectCategory('IT Research & Development')">IT Research & Development</a></li>
         </ul>
       </aside>
-
       <main class="company-list">
         <div class="company-grid">
           <div class="company-card" *ngFor="let comp of filteredCompanies">
