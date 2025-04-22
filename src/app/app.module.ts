@@ -25,6 +25,7 @@ import { SupportComponent } from './support/support.component';
 import { ProfileComponent } from './profile/profile.component';
 import { SettingsComponent } from './settings/settings.component';
 import { HelpMessagesComponent } from './help-messages/help-messages.component';
+import { NotificationComponent } from './notification/notification.component';
 
 @NgModule({
   declarations: [
@@ -44,6 +45,7 @@ import { HelpMessagesComponent } from './help-messages/help-messages.component';
     ProfileComponent,
     SettingsComponent,
     HelpMessagesComponent,
+    NotificationComponent,
   ],
   imports: [
     FormsModule,

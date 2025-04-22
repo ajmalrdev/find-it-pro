@@ -15,6 +15,7 @@ import { SupportComponent } from './support/support.component';
 import { ProfileComponent } from './profile/profile.component';
 import { SettingsComponent } from './settings/settings.component';
 import { HelpMessagesComponent } from './help-messages/help-messages.component';
+import { NotificationComponent } from './notification/notification.component';
 
 const routes: Routes = [
   {path:'',redirectTo:'welcome',pathMatch:'full'},
@@ -32,6 +33,7 @@ const routes: Routes = [
   {path:'profile',component:ProfileComponent,canActivate:[AuthGuard]},
   {path:'settings',component:SettingsComponent,canActivate:[AuthGuard]},
   {path:'helpMessages',component:HelpMessagesComponent,canActivate:[AuthGuard]},
+  {path:'notification-sent',component:NotificationComponent,canActivate:[AuthGuard]},
 
 ];
 
