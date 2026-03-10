@@ -1,6 +1,8 @@
 import { Component } from '@angular/core';
 import { AngularFireAuth } from '@angular/fire/compat/auth';
 import { AngularFirestore } from '@angular/fire/compat/firestore';
+import { Router } from '@angular/router';
+import { Subscription } from 'rxjs';
 
 @Component({
   selector: 'app-settings',
@@ -8,35 +10,66 @@ import { AngularFirestore } from '@angular/fire/compat/firestore';
   styleUrls: ['./settings.component.scss']
 })
 export class SettingsComponent {
+  name: string = '';
+  email: string = '';
+  phone: string = '';
+  bio: string = '';
+  
 
   user: any = null;
   activeTabIndex: number = 0;
-
-  name="Ajmal Roshan K K";
-  email="ajmalroshandev@gmail.com"
+  private authSub: Subscription | undefined;
+  private companySub: Subscription | undefined;
 
 
   constructor(
       private firestore: AngularFirestore,
       private afAuth: AngularFireAuth,
+      private router: Router,
     ) {}
 
     ngOnIt(){
       this.getCurrentUser();
       console.log(this.user);
     }
-
-    getCurrentUser() {
-      this.afAuth.authState.subscribe((user) => {
+    ngOnDestroy() {
+      this.authSub?.unsubscribe();
+      this.companySub?.unsubscribe();
+    }
+    getCurrentUser(): void {
+      this.authSub = this.afAuth.authState.subscribe(user => {
         if (user) {
-          this.firestore.collection('users').doc(user.uid).valueChanges().subscribe(userData => {
-            this.user = userData;
+          this.user = user;
+          this.firestore.collection('users').doc(user.uid).valueChanges().subscribe((userData: any) => {
+            this.name = userData?.name || '';
+            this.email = userData?.email || '';
+            this.phone = userData?.phone || '';
+            this.bio = userData?.bio || '';
           });
-        }else {
-          this.user = null;  // If no user is logged in, set user to null
+        } else {
+          this.router.navigate(['/login']);
         }
       });
     }
+    updateUserProfile(): void {
+      if (!this.user?.uid) return;
+    
+      const updatedData = {
+        name: this.name,
+        email: this.email,
+        phone: this.phone,
+        bio: this.bio,
+      };
+    
+      this.firestore.collection('users').doc(this.user.uid).update(updatedData)
+        .then(() => {
+          console.log('User profile updated successfully!');
+        })
+        .catch((error) => {
+          console.error('Error updating user profile:', error);
+        });
+    }
+    
 
   // Method to change the active tab
   changeTab(index: number): void {
